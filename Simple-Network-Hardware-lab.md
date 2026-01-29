@@ -1,4 +1,4 @@
-[Home](https://github.com/natekreit/NET-330/wiki)
+[Home](https://github.com/natekreit/NET-330/wiki)  
 Issues:
 * Hardware issues
   * ROM card (wouldn’t boot properly)
