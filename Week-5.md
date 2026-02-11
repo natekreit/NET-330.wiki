@@ -5,6 +5,7 @@
 configure terminal
 vlan 100  
 name Clinic  
+
 vlan 110  
 name Office  
 
