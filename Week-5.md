@@ -2,7 +2,7 @@
 
 ## MLS commands
 1. Adding VLANs to the MLS/Router  
-** enable  
+* enable  
 configure terminal  
 vlan 100  
 name Clinic  
