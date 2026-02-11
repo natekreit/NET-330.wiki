@@ -42,6 +42,16 @@
 * no shutdown
 * exit
 
+3. Configuring trunk ports to connect to edge switches.
+* interface range FastEthernet 0/1-3
+* switchport trunk encapsulation dot1q
+* switchport mode trunk
+* switchport trunk allowed vlan add 100
+* switchport trunk allowed vlan add 110
+* switchport trunk allowed vlan add 120
+* switchport trunk allowed vlan add 50
+* switchport trunk allowed vlan add 1
+
 ## Core Switch commands
 
 
