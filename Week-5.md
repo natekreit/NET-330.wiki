@@ -1,10 +1,9 @@
 # Small Enterprise-Class Lab
 
 ## MLS commands
-`
-enable  
+1. Adding VLANs to the MLS/Router
+** enable  
 configure terminal  
-
 vlan 100  
 name Clinic  
 
