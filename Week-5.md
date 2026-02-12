@@ -3,19 +3,20 @@
 ## MLS commands
 1. Adding VLANs to the MLS/Router 
 ``` 
-* enable  
-* configure terminal  
-* vlan 100  
-* name Clinic  
-* vlan 110  
-* name Office  
-* vlan 120  
-* name Visitor  
-* vlan 50  
-* name Counseling
+enable  
+configure terminal  
+vlan 100  
+name Clinic  
+vlan 110  
+name Office  
+vlan 120  
+name Visitor  
+vlan 50  
+name Counseling
 ```
 
 2. Enable Routing  
+```
 * enable  
 * configure terminal  
 * ip routing
@@ -43,7 +44,7 @@
 * ip address 10.14.7.1 255.255.255.0
 * no shutdown
 * exit
-
+```  
 3. Configuring trunk ports to connect to edge switches.
 * interface range FastEthernet 0/1-3
 * switchport trunk encapsulation dot1q
