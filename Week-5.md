@@ -93,3 +93,58 @@ switchport trunk allowed vlan add 1
 ```
 
 ## Edge Switch commands
+1. Adding VLANs to the Core switches  
+```  
+enable
+configure terminal
+vlan 100
+name Clinic
+exit
+vlan 110
+name Office
+exit
+vlan 120
+name Visitor
+exit
+vlan 50
+name Counseling
+exit
+```
+
+2. Assigning ports  
+```
+enable
+configure terminal
+interface range FastEthernet0/2-7
+switchport access vlan 100
+exit
+
+interface range FastEthernet0/8-13
+switchport access vlan 110
+exit
+
+interface range FastEthernet0/14-17
+switchport access vlan 120
+exit
+
+interface range FastEthernet0/18-20
+switchport access vlan 50
+exit
+
+interface range FastEthernet0/21-23
+switchport access vlan 1
+exit
+```
+
+3. Configure Trunk to Core
+```
+enable
+configure terminal
+interface FastEthernet0/1
+switchport mode trunk
+switchport trunk allowed vlan add 100
+switchport trunk allowed vlan add 110
+switchport trunk allowed vlan add 120
+switchport trunk allowed vlan add 50
+switchport trunk allowed vlan add 1
+```
