@@ -17,43 +17,45 @@ name Counseling
 
 2. Enable Routing  
 ```
-* enable  
-* configure terminal  
-* ip routing
-* interface vlan 100
-* ip address 10.14.0.1 255.255.254.0
-* exit
+enable  
+configure terminal  
+ip routing
+interface vlan 100
+ip address 10.14.0.1 255.255.254.0
+exit
 
-* ip routing
-* interface vlan 110
-* ip address 10.14.2.1 255.255.254.0
-* exit
+ip routing
+interface vlan 110
+ip address 10.14.2.1 255.255.254.0
+exit
 
-* ip routing
-* interface vlan 120
-* ip address 10.14.4.1 255.255.254.0
-* exit
+ip routing
+interface vlan 120
+ip address 10.14.4.1 255.255.254.0
+exit
 
-* ip routing
-* interface vlan 50
-* ip address 10.14.6.1 255.255.255.0
-* exit
+ip routing
+interface vlan 50
+ip address 10.14.6.1 255.255.255.0
+exit
 
-* ip routing
-* interface vlan 1
-* ip address 10.14.7.1 255.255.255.0
-* no shutdown
-* exit
+ip routing
+interface vlan 1
+ip address 10.14.7.1 255.255.255.0
+no shutdown
+exit
 ```  
-3. Configuring trunk ports to connect to edge switches.
-* interface range FastEthernet 0/1-3
-* switchport trunk encapsulation dot1q
-* switchport mode trunk
-* switchport trunk allowed vlan add 100
-* switchport trunk allowed vlan add 110
-* switchport trunk allowed vlan add 120
-* switchport trunk allowed vlan add 50
-* switchport trunk allowed vlan add 1
+3. Configuring trunk ports to connect to edge switches.  
+```
+interface range FastEthernet 0/1-3
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan add 100
+switchport trunk allowed vlan add 110
+switchport trunk allowed vlan add 120
+switchport trunk allowed vlan add 50
+switchport trunk allowed vlan add 1
+```
 
 ## Core Switch commands
 
