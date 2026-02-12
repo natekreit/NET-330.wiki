@@ -3,16 +3,20 @@
 ## MLS commands
 1. Adding VLANs to the MLS/Router 
 ``` 
-enable  
-configure terminal  
-vlan 100  
-name Clinic  
-vlan 110  
-name Office  
-vlan 120  
-name Visitor  
-vlan 50  
+enable
+configure terminal
+vlan 100
+name Clinic
+exit
+vlan 110
+name Office
+exit
+vlan 120
+name Visitor
+exit
+vlan 50
 name Counseling
+exit
 ```
 
 2. Enable Routing  
@@ -58,6 +62,7 @@ switchport trunk allowed vlan add 1
 ```
 
 ## Core Switch commands
+1. Adding VLANs to the Core switches
 ```  
 enable
 configure terminal
@@ -73,6 +78,18 @@ exit
 vlan 50
 name Counseling
 exit
+```
+2. Configuring trunk ports to Router and Edge
+```
+enable
+configure terminal
+interface FastEthernet0/1
+switchport mode trunk
+switchport trunk allowed vlan add 100
+switchport trunk allowed vlan add 110
+switchport trunk allowed vlan add 120
+switchport trunk allowed vlan add 50
+switchport trunk allowed vlan add 1
 ```
 
 ## Edge Switch commands
