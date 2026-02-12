@@ -1,7 +1,8 @@
 # Small Enterprise-Class Lab
 
 ## MLS commands
-1. Adding VLANs to the MLS/Router  
+1. Adding VLANs to the MLS/Router 
+``` 
 * enable  
 * configure terminal  
 * vlan 100  
@@ -12,6 +13,7 @@
 * name Visitor  
 * vlan 50  
 * name Counseling
+```
 
 2. Enable Routing  
 * enable  
