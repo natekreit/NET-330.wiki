@@ -58,6 +58,21 @@ switchport trunk allowed vlan add 1
 ```
 
 ## Core Switch commands
-
+```  
+enable
+configure terminal
+vlan 100
+name Clinic
+exit
+vlan 110
+name Office
+exit
+vlan 120
+name Visitor
+exit
+vlan 50
+name Counseling
+exit
+```
 
 ## Edge Switch commands
