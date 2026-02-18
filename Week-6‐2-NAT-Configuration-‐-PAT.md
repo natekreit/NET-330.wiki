@@ -28,8 +28,11 @@ Router2(config-if)#ip address 30.0.0.2 255.0.0.0
 Router2(config-if)#no shutdown
 Router2(config-if)#exit
 ```  
+3. Configure Routing  
+`ip route 0.0.0.0 0.0.0.0 30.0.0.2`  
 
-3. Configure PAT on Router 1  
+
+4. Configure PAT on Router 1  
 * Define "Inside" and "Outside" on your NAT interfaces  
 ```
 Router1(config)#interface fastEthernet 0/0
