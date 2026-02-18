@@ -29,7 +29,7 @@ Router2(config-if)#no shutdown
 Router2(config-if)#exit
 ```  
 3. Configure Routing  
-`ip route 0.0.0.0 0.0.0.0 30.0.0.2`  
+`Router1(config)#ip route 0.0.0.0 0.0.0.0 30.0.0.2`  
 
 
 4. Configure PAT on Router 1  
