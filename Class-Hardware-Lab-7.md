@@ -1,0 +1,48 @@
+## Adding Vlans
+```
+enable
+configure terminal
+vlan 100
+name G1-Admin
+exit
+vlan 110
+name G1-Staff
+exit
+vlan 200
+name G2-Admin
+exit
+vlan 210
+name G2-Staff
+exit
+```
+
+## Enabling Routing
+```
+enable  
+configure terminal  
+ip routing
+interface vlan 100
+ip address 172.16.10.1 255.255.255.0
+exit
+
+ip routing
+interface vlan 110
+ip address 172.16.11.1 255.255.255.0
+exit
+
+ip routing
+interface vlan 200
+ip address 172.16.20.1 255.255.255.0
+exit
+
+ip routing
+interface vlan 210
+ip address 172.16.21.1 255.255.255.0
+exit
+
+ip routing
+interface vlan 1
+ip address 153.104.1.1 255.255.255.0
+no shutdown
+exit
+```
