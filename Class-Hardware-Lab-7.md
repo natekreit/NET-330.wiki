@@ -46,3 +46,29 @@ ip address 153.104.1.1 255.255.255.0
 no shutdown
 exit
 ```
+
+## Assigning Ports on edge switches
+```
+enable
+configure terminal
+interface range FastEthernet0/3-12
+switchport access vlan 100
+exit
+
+interface range FastEthernet0/13-20
+switchport access vlan 110
+exit
+```
+
+## Configure trunk ports on MLS
+```
+enable
+configure terminal
+interface FastEthernet0/1
+switchport mode trunk
+switchport trunk allowed vlan add 100
+switchport trunk allowed vlan add 110
+switchport trunk allowed vlan add 200
+switchport trunk allowed vlan add 210
+switchport trunk allowed vlan add 1
+```
