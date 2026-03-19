@@ -1,6 +1,6 @@
 ## Useful Commands
 ### BTV-Router
-'''
+```
 en
 conf t
 hostname btv-router
@@ -18,10 +18,10 @@ default-information originate
 network 172.16.10.0 0.0.0.255 area 0
 network 172.16.0.0 0.0.0.3 area 0
 exit
-'''
+```
 
 ### MTL-Router
-'''
+```
 en
 conf t
 hostname mtl-router
@@ -38,10 +38,10 @@ router ospf 1
 network 172.16.20.0 0.0.0.255 area 0
 network 172.16.0.0 0.0.0.3 area 0
 exit
-'''
+```
 
 ### BTV-Dist-Multi-Layer-Switch
-'''
+```
 en
 conf t
 hostname btv-multi-layer-switch
@@ -77,4 +77,4 @@ network 172.16.5.0 0.0.0.255 area 0
 network 172.16.6.0 0.0.0.255 area 0
 network 172.16.10.0 0.0.0.255 area 0
 exit
-'''
+```
